@@ -1,0 +1,28 @@
+{
+  "name": "Projectprioritering Scoringstool",
+  "short_name": "Prioritering",
+  "description": "Geautomatiseerde projectprioritering met consent-gewogen scoringsmodel",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2F5496",
+  "theme_color": "#2F5496",
+  "orientation": "any",
+  "lang": "nl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["productivity", "business"],
+  "prefer_related_applications": false
+}
